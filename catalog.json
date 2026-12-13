@@ -1,4 +1,80 @@
 {
+ "shelves": [
+  {
+   "name": "Jesus and Salvation",
+   "books": [
+    "steps-to-christ",
+    "desire-of-ages",
+    "christs-object-lessons",
+    "thoughts-from-the-mount-of-blessing"
+   ]
+  },
+  {
+   "name": "Bible History",
+   "books": [
+    "patriarchs-and-prophets",
+    "prophets-and-kings",
+    "acts-of-the-apostles",
+    "sketches-from-the-life-of-paul",
+    "great-controversy"
+   ]
+  },
+  {
+   "name": "Youth and Children",
+   "books": [
+    "messages-to-young-people",
+    "christ-our-saviour",
+    "appeal-to-the-youth"
+   ]
+  },
+  {
+   "name": "Family and Education",
+   "books": [
+    "education",
+    "counsels-to-parents-teachers-students",
+    "fundamentals-of-christian-education",
+    "appeal-to-mothers"
+   ]
+  },
+  {
+   "name": "Health",
+   "books": [
+    "ministry-of-healing",
+    "christian-temperance",
+    "healthful-living"
+   ]
+  },
+  {
+   "name": "Church Work",
+   "books": [
+    "gospel-workers",
+    "testimonies-to-ministers"
+   ]
+  },
+  {
+   "name": "Testimonies",
+   "books": [
+    "testimonies-3",
+    "testimonies-4",
+    "testimonies-9",
+    "special-testimonies-series-b"
+   ]
+  },
+  {
+   "name": "Her Life and Early Books",
+   "books": [
+    "life-sketches",
+    "christian-experience-and-teachings",
+    "early-writings",
+    "christian-experience-and-views",
+    "supplement-experience-and-views",
+    "spiritual-gifts-1",
+    "spiritual-gifts-2",
+    "spiritual-gifts-3",
+    "spiritual-gifts-4a"
+   ]
+  }
+ ],
  "books": [
   {
    "id": "steps-to-christ",

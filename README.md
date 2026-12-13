@@ -8,6 +8,9 @@ files. It is public so members can download the books for free.
 - `catalog.json`: the list of books the app reads.
 - `books/<id>.json.gz`: one book (chapters and paragraphs, with the printed page numbers).
 - `covers/<id>.jpg`: a small copy of the old printing's own cover (optional).
+- `shelves` in `catalog.json`: the categories members see (Jesus and Salvation,
+  Youth and Children, Health, ...), in order, each with its books in order. A book
+  not in any category shows under "More books" until you add it to one.
 
 ## How to add a book
 
