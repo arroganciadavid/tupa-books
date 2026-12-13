@@ -22,3 +22,12 @@ files. It is public so members can download the books for free.
    hidden. Turn it on and members see it. No new app release is needed.
 
 Never change a book's `n` in `catalog.json`: members' bookmarks and notes use it.
+
+## Game words
+
+`games/words.json` holds the words and clues for the Tupa Bible crossword and
+word search. Add a word or fix a clue there, and phones pick it up the next
+time Tupa opens (from version 1.0.19). Each entry: `word` (one word, capital
+letters A-Z, 3 to 15 letters), `clue`, and `ref` (the King James verse where
+the word is found). Words the app already has can be left out; an entry with
+the same word replaces its clue.

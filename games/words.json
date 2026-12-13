@@ -1,0 +1,775 @@
+{
+  "about": "Words and clues for the Tupa Bible crossword and word search. Add or fix entries here; phones pick them up the next time Tupa opens. word: one word, capital letters A-Z, at least 3. clue: what the player reads. ref: the King James verse where the word is found.",
+  "words": [
+    {
+      "word": "NOAH",
+      "clue": "Built the ark and was saved from the flood",
+      "ref": "Genesis 6:22"
+    },
+    {
+      "word": "ARK",
+      "clue": "The boat God told Noah to build",
+      "ref": "Genesis 6:14"
+    },
+    {
+      "word": "BOW",
+      "clue": "God set His ___ in the cloud as a sign of His covenant",
+      "ref": "Genesis 9:13"
+    },
+    {
+      "word": "EDEN",
+      "clue": "The garden where God put Adam",
+      "ref": "Genesis 2:8"
+    },
+    {
+      "word": "ADAM",
+      "clue": "The first man, who gave names to all the animals",
+      "ref": "Genesis 2:20"
+    },
+    {
+      "word": "EVE",
+      "clue": "The mother of all living",
+      "ref": "Genesis 3:20"
+    },
+    {
+      "word": "ABRAHAM",
+      "clue": "Called the friend of God",
+      "ref": "James 2:23"
+    },
+    {
+      "word": "ISAAC",
+      "clue": "The son of promise, born to Sarah",
+      "ref": "Genesis 21:3"
+    },
+    {
+      "word": "JACOB",
+      "clue": "His name was changed to Israel",
+      "ref": "Genesis 32:28"
+    },
+    {
+      "word": "JOSEPH",
+      "clue": "Sold by his brothers, later ruler in Egypt",
+      "ref": "Genesis 37:28"
+    },
+    {
+      "word": "MOSES",
+      "clue": "God called him from the burning bush",
+      "ref": "Exodus 3:4"
+    },
+    {
+      "word": "PHARAOH",
+      "clue": "King of Egypt who would not let Israel go",
+      "ref": "Exodus 5:2"
+    },
+    {
+      "word": "MANNA",
+      "clue": "Bread from heaven in the wilderness",
+      "ref": "Exodus 16:15"
+    },
+    {
+      "word": "SINAI",
+      "clue": "The mount where God gave the law",
+      "ref": "Exodus 19:20"
+    },
+    {
+      "word": "JOSHUA",
+      "clue": "Led Israel into Canaan after Moses",
+      "ref": "Joshua 1:1"
+    },
+    {
+      "word": "JERICHO",
+      "clue": "The city whose walls fell down flat",
+      "ref": "Joshua 6:1"
+    },
+    {
+      "word": "RUTH",
+      "clue": "Said: thy God shall be my God",
+      "ref": "Ruth 1:16"
+    },
+    {
+      "word": "SAMUEL",
+      "clue": "The boy who said: Speak; for thy servant heareth",
+      "ref": "1 Samuel 3:10"
+    },
+    {
+      "word": "DAVID",
+      "clue": "The shepherd boy who killed Goliath",
+      "ref": "1 Samuel 17:50"
+    },
+    {
+      "word": "GOLIATH",
+      "clue": "The giant of Gath",
+      "ref": "1 Samuel 17:4"
+    },
+    {
+      "word": "SOLOMON",
+      "clue": "The king who asked God for wisdom",
+      "ref": "1 Kings 3:5"
+    },
+    {
+      "word": "ELIJAH",
+      "clue": "Went up by a whirlwind into heaven",
+      "ref": "2 Kings 2:11"
+    },
+    {
+      "word": "DANIEL",
+      "clue": "Thrown into the den of lions",
+      "ref": "Daniel 6:16"
+    },
+    {
+      "word": "ESTHER",
+      "clue": "The queen who saved her people",
+      "ref": "Esther 7:3"
+    },
+    {
+      "word": "JONAH",
+      "clue": "Swallowed by a great fish",
+      "ref": "Jonah 1:17"
+    },
+    {
+      "word": "JOB",
+      "clue": "A perfect and upright man who lost everything",
+      "ref": "Job 1:1"
+    },
+    {
+      "word": "BETHLEHEM",
+      "clue": "The town where Jesus was born",
+      "ref": "Matthew 2:1"
+    },
+    {
+      "word": "MARY",
+      "clue": "The mother of Jesus",
+      "ref": "Matthew 1:18"
+    },
+    {
+      "word": "MANGER",
+      "clue": "Where baby Jesus was laid",
+      "ref": "Luke 2:7"
+    },
+    {
+      "word": "JORDAN",
+      "clue": "The river where Jesus was baptized",
+      "ref": "Matthew 3:13"
+    },
+    {
+      "word": "PETER",
+      "clue": "Walked on the water to go to Jesus",
+      "ref": "Matthew 14:29"
+    },
+    {
+      "word": "JUDAS",
+      "clue": "Betrayed Jesus for thirty pieces of silver",
+      "ref": "Matthew 26:14"
+    },
+    {
+      "word": "LAZARUS",
+      "clue": "Jesus raised him from the dead",
+      "ref": "John 11:43"
+    },
+    {
+      "word": "ZACCHAEUS",
+      "clue": "The short man who climbed a tree to see Jesus",
+      "ref": "Luke 19:5"
+    },
+    {
+      "word": "PAUL",
+      "clue": "The apostle who wrote to the Romans",
+      "ref": "Romans 1:1"
+    },
+    {
+      "word": "STEPHEN",
+      "clue": "The first martyr, stoned for his faith",
+      "ref": "Acts 7:59"
+    },
+    {
+      "word": "PATMOS",
+      "clue": "The island where John saw the Revelation",
+      "ref": "Revelation 1:9"
+    },
+    {
+      "word": "SABBATH",
+      "clue": "The seventh day, blessed and made holy",
+      "ref": "Exodus 20:10"
+    },
+    {
+      "word": "SEVENTH",
+      "clue": "The day God rested from all His work",
+      "ref": "Genesis 2:2"
+    },
+    {
+      "word": "TITHE",
+      "clue": "A tenth that is holy unto the Lord",
+      "ref": "Leviticus 27:30"
+    },
+    {
+      "word": "PRAYER",
+      "clue": "My house shall be called a house of ___",
+      "ref": "Matthew 21:13"
+    },
+    {
+      "word": "FAITH",
+      "clue": "The substance of things hoped for",
+      "ref": "Hebrews 11:1"
+    },
+    {
+      "word": "HOPE",
+      "clue": "Faith, ___, and charity",
+      "ref": "1 Corinthians 13:13"
+    },
+    {
+      "word": "CHARITY",
+      "clue": "The greatest of the three",
+      "ref": "1 Corinthians 13:13"
+    },
+    {
+      "word": "GRACE",
+      "clue": "By ___ are ye saved through faith",
+      "ref": "Ephesians 2:8"
+    },
+    {
+      "word": "MERCY",
+      "clue": "Blessed are the merciful: they shall obtain ___",
+      "ref": "Matthew 5:7"
+    },
+    {
+      "word": "PEACE",
+      "clue": "Blessed are the ___makers",
+      "ref": "Matthew 5:9"
+    },
+    {
+      "word": "LIGHT",
+      "clue": "Thy word is a lamp unto my feet, and a ___",
+      "ref": "Psalm 119:105"
+    },
+    {
+      "word": "LAMP",
+      "clue": "Thy word is a ___ unto my feet",
+      "ref": "Psalm 119:105"
+    },
+    {
+      "word": "SHEPHERD",
+      "clue": "The Lord is my ___",
+      "ref": "Psalm 23:1"
+    },
+    {
+      "word": "LAMB",
+      "clue": "Behold the ___ of God",
+      "ref": "John 1:29"
+    },
+    {
+      "word": "VINE",
+      "clue": "I am the ___, ye are the branches",
+      "ref": "John 15:5"
+    },
+    {
+      "word": "BREAD",
+      "clue": "I am the ___ of life",
+      "ref": "John 6:35"
+    },
+    {
+      "word": "WAY",
+      "clue": "I am the ___, the truth, and the life",
+      "ref": "John 14:6"
+    },
+    {
+      "word": "TRUTH",
+      "clue": "Ye shall know the ___, and it shall make you free",
+      "ref": "John 8:32"
+    },
+    {
+      "word": "CROSS",
+      "clue": "Jesus endured it for the joy set before Him",
+      "ref": "Hebrews 12:2"
+    },
+    {
+      "word": "TOMB",
+      "clue": "Joseph laid Jesus in his new ___",
+      "ref": "Matthew 27:60"
+    },
+    {
+      "word": "ANGEL",
+      "clue": "Rolled back the stone from the door",
+      "ref": "Matthew 28:2"
+    },
+    {
+      "word": "HEAVEN",
+      "clue": "In the beginning God created the ___ and the earth",
+      "ref": "Genesis 1:1"
+    },
+    {
+      "word": "CREATED",
+      "clue": "In the beginning God ___ the heaven and the earth",
+      "ref": "Genesis 1:1"
+    },
+    {
+      "word": "BAPTIZED",
+      "clue": "He that believeth and is ___ shall be saved",
+      "ref": "Mark 16:16"
+    },
+    {
+      "word": "REPENT",
+      "clue": "___ ye, for the kingdom of heaven is at hand",
+      "ref": "Matthew 3:2"
+    },
+    {
+      "word": "TEMPLE",
+      "clue": "Your body is the ___ of the Holy Ghost",
+      "ref": "1 Corinthians 6:19"
+    },
+    {
+      "word": "TEMPERANCE",
+      "clue": "Part of the fruit of the Spirit: self-control",
+      "ref": "Galatians 5:23"
+    },
+    {
+      "word": "PROPHECY",
+      "clue": "The testimony of Jesus is the spirit of ___",
+      "ref": "Revelation 19:10"
+    },
+    {
+      "word": "COMMANDMENTS",
+      "clue": "If ye love me, keep my ___",
+      "ref": "John 14:15"
+    },
+    {
+      "word": "PSALMS",
+      "clue": "The book of songs and praises",
+      "ref": "Luke 20:42"
+    },
+    {
+      "word": "PROVERBS",
+      "clue": "Solomon spoke three thousand of these",
+      "ref": "1 Kings 4:32"
+    },
+    {
+      "word": "EGYPT",
+      "clue": "Joseph was sold into this land",
+      "ref": "Genesis 37:28"
+    },
+    {
+      "word": "JERUSALEM",
+      "clue": "The holy city, new ___, coming down from God",
+      "ref": "Revelation 21:2"
+    },
+    {
+      "word": "GOSPEL",
+      "clue": "Go ye into all the world, and preach the ___",
+      "ref": "Mark 16:15"
+    },
+    {
+      "word": "SALT",
+      "clue": "Ye are the ___ of the earth",
+      "ref": "Matthew 5:13"
+    },
+    {
+      "word": "TALENTS",
+      "clue": "The master gave his servants five, two, and one",
+      "ref": "Matthew 25:15"
+    },
+    {
+      "word": "SOWER",
+      "clue": "Went forth to sow seed",
+      "ref": "Matthew 13:3"
+    },
+    {
+      "word": "SAMARITAN",
+      "clue": "The good neighbour who helped the wounded man",
+      "ref": "Luke 10:33"
+    },
+    {
+      "word": "TRUMPET",
+      "clue": "Will sound when the dead are raised",
+      "ref": "1 Corinthians 15:52"
+    },
+    {
+      "word": "CLOUDS",
+      "clue": "Jesus will come with ___",
+      "ref": "Revelation 1:7"
+    },
+    {
+      "word": "DOVE",
+      "clue": "The Spirit came down like a ___ at Jesus' baptism",
+      "ref": "Matthew 3:16"
+    },
+    {
+      "word": "FISHERS",
+      "clue": "I will make you ___ of men",
+      "ref": "Matthew 4:19"
+    },
+    {
+      "word": "TWELVE",
+      "clue": "The number of apostles",
+      "ref": "Matthew 10:2"
+    },
+    {
+      "word": "FORTY",
+      "clue": "Days Jesus fasted in the wilderness",
+      "ref": "Matthew 4:2"
+    },
+    {
+      "word": "CAIN",
+      "clue": "The first son of Adam and Eve",
+      "ref": "Genesis 4:1"
+    },
+    {
+      "word": "ABEL",
+      "clue": "Keeper of sheep, brother of Cain",
+      "ref": "Genesis 4:2"
+    },
+    {
+      "word": "SARAH",
+      "clue": "Wife of Abraham, renamed by God from Sarai",
+      "ref": "Genesis 17:15"
+    },
+    {
+      "word": "REBEKAH",
+      "clue": "She came out with her pitcher and became the wife of Isaac",
+      "ref": "Genesis 24:15"
+    },
+    {
+      "word": "RACHEL",
+      "clue": "Laban's daughter who came with the sheep",
+      "ref": "Genesis 29:6"
+    },
+    {
+      "word": "BENJAMIN",
+      "clue": "Rachel's last son, named by his father",
+      "ref": "Genesis 35:18"
+    },
+    {
+      "word": "AARON",
+      "clue": "Brother of Moses who could speak well",
+      "ref": "Exodus 4:14"
+    },
+    {
+      "word": "MIRIAM",
+      "clue": "The prophetess who took a timbrel and sang",
+      "ref": "Exodus 15:20"
+    },
+    {
+      "word": "SAMSON",
+      "clue": "The strong judge whose mother was told he would be a Nazarite",
+      "ref": "Judges 13:24"
+    },
+    {
+      "word": "HANNAH",
+      "clue": "She prayed for a son at Shiloh",
+      "ref": "1 Samuel 1:2"
+    },
+    {
+      "word": "SAUL",
+      "clue": "The first king of Israel, taller than all the people",
+      "ref": "1 Samuel 9:2"
+    },
+    {
+      "word": "JONATHAN",
+      "clue": "His soul was knit with the soul of David",
+      "ref": "1 Samuel 18:1"
+    },
+    {
+      "word": "ELISHA",
+      "clue": "The son of Shaphat, anointed to follow Elijah",
+      "ref": "1 Kings 19:16"
+    },
+    {
+      "word": "NEHEMIAH",
+      "clue": "His book begins: The words of ___ the son of Hachaliah",
+      "ref": "Nehemiah 1:1"
+    },
+    {
+      "word": "ISAIAH",
+      "clue": "The son of Amoz who saw a vision about Judah",
+      "ref": "Isaiah 1:1"
+    },
+    {
+      "word": "JEREMIAH",
+      "clue": "The son of Hilkiah, a priest of Anathoth",
+      "ref": "Jeremiah 1:1"
+    },
+    {
+      "word": "EZEKIEL",
+      "clue": "The priest who saw visions by the river Chebar",
+      "ref": "Ezekiel 1:3"
+    },
+    {
+      "word": "NINEVEH",
+      "clue": "The great city Jonah was sent to",
+      "ref": "Jonah 1:2"
+    },
+    {
+      "word": "BABYLON",
+      "clue": "Nebuchadnezzar was its king",
+      "ref": "Daniel 1:1"
+    },
+    {
+      "word": "NAZARETH",
+      "clue": "The city where Jesus grew up",
+      "ref": "Matthew 2:23"
+    },
+    {
+      "word": "GALILEE",
+      "clue": "The sea where Peter and Andrew cast their net",
+      "ref": "Matthew 4:18"
+    },
+    {
+      "word": "JOHN",
+      "clue": "He came preaching in the wilderness of Judaea",
+      "ref": "Matthew 3:1"
+    },
+    {
+      "word": "ANDREW",
+      "clue": "Peter's brother, a fisherman",
+      "ref": "Matthew 4:18"
+    },
+    {
+      "word": "THOMAS",
+      "clue": "The disciple called Didymus",
+      "ref": "John 20:24"
+    },
+    {
+      "word": "MATTHEW",
+      "clue": "He sat at the receipt of custom",
+      "ref": "Matthew 9:9"
+    },
+    {
+      "word": "BARNABAS",
+      "clue": "Joses, called the son of consolation",
+      "ref": "Acts 4:36"
+    },
+    {
+      "word": "TIMOTHY",
+      "clue": "Paul's dearly beloved son in the faith",
+      "ref": "2 Timothy 1:2"
+    },
+    {
+      "word": "NICODEMUS",
+      "clue": "A ruler of the Jews who came to Jesus by night",
+      "ref": "John 3:1"
+    },
+    {
+      "word": "MARTHA",
+      "clue": "She received Jesus into her house",
+      "ref": "Luke 10:38"
+    },
+    {
+      "word": "PILATE",
+      "clue": "The governor Jesus was delivered to",
+      "ref": "Matthew 27:2"
+    },
+    {
+      "word": "LION",
+      "clue": "The devil walks about as a roaring ___",
+      "ref": "1 Peter 5:8"
+    },
+    {
+      "word": "RAVEN",
+      "clue": "The first bird Noah sent out",
+      "ref": "Genesis 8:7"
+    },
+    {
+      "word": "SERPENT",
+      "clue": "More subtil than any beast of the field",
+      "ref": "Genesis 3:1"
+    },
+    {
+      "word": "RAINBOW",
+      "clue": "Round about the throne, like an emerald",
+      "ref": "Revelation 4:3"
+    },
+    {
+      "word": "STAR",
+      "clue": "The wise men saw it in the east",
+      "ref": "Matthew 2:2"
+    },
+    {
+      "word": "WATER",
+      "clue": "Whoever drinks what Jesus gives shall never thirst",
+      "ref": "John 4:14"
+    },
+    {
+      "word": "WINE",
+      "clue": "The water was made this at Cana",
+      "ref": "John 2:9"
+    },
+    {
+      "word": "FIG",
+      "clue": "The tree Jesus found with nothing but leaves",
+      "ref": "Matthew 21:19"
+    },
+    {
+      "word": "OLIVE",
+      "clue": "The dove brought back this leaf",
+      "ref": "Genesis 8:11"
+    },
+    {
+      "word": "MUSTARD",
+      "clue": "Faith as a grain of ___ seed",
+      "ref": "Matthew 17:20"
+    },
+    {
+      "word": "SEED",
+      "clue": "The ___ is the word of God",
+      "ref": "Luke 8:11"
+    },
+    {
+      "word": "HARVEST",
+      "clue": "The ___ truly is plenteous, but the labourers are few",
+      "ref": "Matthew 9:37"
+    },
+    {
+      "word": "PEARL",
+      "clue": "One of great price",
+      "ref": "Matthew 13:46"
+    },
+    {
+      "word": "SHIELD",
+      "clue": "The ___ of faith",
+      "ref": "Ephesians 6:16"
+    },
+    {
+      "word": "SWORD",
+      "clue": "The ___ of the Spirit, which is the word of God",
+      "ref": "Ephesians 6:17"
+    },
+    {
+      "word": "HELMET",
+      "clue": "The ___ of salvation",
+      "ref": "Ephesians 6:17"
+    },
+    {
+      "word": "ARMOUR",
+      "clue": "Put on the whole ___ of God",
+      "ref": "Ephesians 6:11"
+    },
+    {
+      "word": "SALVATION",
+      "clue": "There is none in any other name",
+      "ref": "Acts 4:12"
+    },
+    {
+      "word": "EARTH",
+      "clue": "In the beginning God created the heaven and the ___",
+      "ref": "Genesis 1:1"
+    },
+    {
+      "word": "GLORY",
+      "clue": "The heavens declare the ___ of God",
+      "ref": "Psalms 19:1"
+    },
+    {
+      "word": "PRAISE",
+      "clue": "Let every thing that hath breath ___ the LORD",
+      "ref": "Psalms 150:6"
+    },
+    {
+      "word": "HOLY",
+      "clue": "The seraphims cried this three times",
+      "ref": "Isaiah 6:3"
+    },
+    {
+      "word": "SPIRIT",
+      "clue": "God is a ___",
+      "ref": "John 4:24"
+    },
+    {
+      "word": "LOVE",
+      "clue": "God is ___",
+      "ref": "1 John 4:8"
+    },
+    {
+      "word": "JOY",
+      "clue": "A fruit of the Spirit, after love",
+      "ref": "Galatians 5:22"
+    },
+    {
+      "word": "GOODNESS",
+      "clue": "A fruit of the Spirit, after gentleness",
+      "ref": "Galatians 5:22"
+    },
+    {
+      "word": "MEEKNESS",
+      "clue": "A fruit of the Spirit, after faith",
+      "ref": "Galatians 5:23"
+    },
+    {
+      "word": "PATIENCE",
+      "clue": "The trying of your faith worketh this",
+      "ref": "James 1:3"
+    },
+    {
+      "word": "FORGIVE",
+      "clue": "___ us our debts",
+      "ref": "Matthew 6:12"
+    },
+    {
+      "word": "RESURRECTION",
+      "clue": "I am the ___, and the life",
+      "ref": "John 11:25"
+    },
+    {
+      "word": "JUDGMENT",
+      "clue": "The hour of his ___ is come",
+      "ref": "Revelation 14:7"
+    },
+    {
+      "word": "SANCTUARY",
+      "clue": "Unto two thousand three hundred days; then shall it be cleansed",
+      "ref": "Daniel 8:14"
+    },
+    {
+      "word": "PROPHET",
+      "clue": "God would raise up one like Moses",
+      "ref": "Deuteronomy 18:15"
+    },
+    {
+      "word": "CHARIOT",
+      "clue": "Elijah was parted from Elisha by one of fire",
+      "ref": "2 Kings 2:11"
+    },
+    {
+      "word": "WHIRLWIND",
+      "clue": "Elijah went up by this into heaven",
+      "ref": "2 Kings 2:11"
+    },
+    {
+      "word": "FURNACE",
+      "clue": "The burning fiery ___",
+      "ref": "Daniel 3:6"
+    },
+    {
+      "word": "SHADRACH",
+      "clue": "One of the three who would not bow to the golden image",
+      "ref": "Daniel 3:12"
+    },
+    {
+      "word": "GIDEON",
+      "clue": "He threshed wheat by the winepress",
+      "ref": "Judges 6:11"
+    },
+    {
+      "word": "DEBORAH",
+      "clue": "A prophetess who judged Israel",
+      "ref": "Judges 4:4"
+    },
+    {
+      "word": "NAOMI",
+      "clue": "Ruth's mother-in-law",
+      "ref": "Ruth 1:2"
+    },
+    {
+      "word": "BOAZ",
+      "clue": "A mighty man of wealth, kinsman of Naomi's husband",
+      "ref": "Ruth 2:1"
+    },
+    {
+      "word": "WALL",
+      "clue": "At Jericho it fell down flat",
+      "ref": "Joshua 6:20"
+    },
+    {
+      "word": "ENOCH",
+      "clue": "He walked with God, and God took him",
+      "ref": "Genesis 5:24"
+    }
+  ]
+}
